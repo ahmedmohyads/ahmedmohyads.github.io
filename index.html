@@ -174,6 +174,16 @@ nav{gap:14px}nav a{display:none}
 <div class="arr"><button type="button" id="prev" aria-label="Previous videos">‹</button><button type="button" id="next" aria-label="Next videos">›</button></div></div>
 <div class="reel" id="reel" tabindex="0" role="group" aria-label="Videos"></div></div></section>
 
+<section class="film" id="doctor"><div class="in two"><div class="t">
+<p class="where"><span class="e">Dr. Tarief Osama, health video, December 2026</span><span class="a">د. طريف أسامة، فيديو توعية صحية، ديسمبر 2026</span></p>
+<h2><span class="e">One wire asks the question and answers it</span><span class="a">سلك واحد يسأل ويجيب</span></h2>
+<p class="e">Patients ask whether a stent expires. A stent is a wire mesh, so one wire tells the whole story: it is the question mark around the doctor, then the stent, then it opens inside an artery and comes back as a question. 52 seconds.</p>
+<p class="a">يسأل المرضى: هل للدعامة عمر افتراضي؟ والدعامة شبكة من سلك معدني، لذلك يحكي سلك واحد القصة كلها: علامة استفهام حول الدكتور، ثم دعامة، ثم ينفتح داخل الشريان، ويعود سؤالًا. 52 ثانية.</p>
+<p class="e">I started from a finished clip, not raw footage. I removed the captions burned into the picture, then designed the moving Arabic words and the artery, and added strings and sound effects. Made with Remotion and AI tools.</p>
+<p class="a">بدأت من فيديو جاهز وليس من تصوير خام. أزلت الكلام المطبوع على الصورة، ثم صممت حركة الكلمات العربية والشريان، وأضفت الأوتار والمؤثرات الصوتية. صُنع بأدوات Remotion والذكاء الاصطناعي.</p>
+<p class="note"><span class="e">The medical words are the doctor's own. I cut one question that was asked twice and changed nothing else in the speech.</span><span class="a">الكلام الطبي كلام الدكتور نفسه. حذفت سؤالًا تكرر مرتين، ولم أغيّر شيئًا آخر من الكلام.</span></p></div>
+<div class="t tall"><video controls playsinline preload="none" poster="img/doctor.jpg" src="video/dr-tarief-stent.mp4" aria-label="Dr. Tarief Osama on stents, in Arabic"></video></div></div></section>
+
 <section class="early" id="early"><div class="in"><div class="two"><div class="t">
 <p class="where"><span class="e">Warshty, furniture brand, Egypt, 2023</span><span class="a">ورشتي، علامة أثاث، مصر، 2023</span></p>
 <h2><span class="e">373 buyer chats at EGP 3.20 each</span><span class="a">373 محادثة شراء، الواحدة بـ3.20 جنيه</span></h2>
@@ -196,7 +206,7 @@ nav{gap:14px}nav a{display:none}
 {
 const $=i=>document.getElementById(i),R=document.documentElement,tx=(e,a,t='span')=>`<${t} class="e">${e}</${t}><${t} class="a">${a}</${t}>`,put=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
 const im=n=>`<img src="img/${n}.jpg" alt="">`;
-$('wall').innerHTML=[['f1','towers*','siren','frio'],['plan','f2','swipe','lift','f3'],['vend','fdubai','flat1','f6','windows'],['gift','f4','till','tower']].map(c=>`<div>${c.map(n=>n.endsWith('*')?`<video id="live" src="video/sixty-towers.mp4" poster="img/towers.jpg" muted loop playsinline preload="none"></video>`:im(n)).join('')}</div>`).join('');
+$('wall').innerHTML=[['f1','towers*','siren','doctor-q','frio'],['plan','f2','swipe','lift','f3'],['vend','fdubai','flat1','f6','windows'],['gift','f4','till','tower']].map(c=>`<div>${c.map(n=>n.endsWith('*')?`<video id="live" src="video/sixty-towers.mp4" poster="img/towers.jpg" muted loop playsinline preload="none"></video>`:im(n)).join('')}</div>`).join('');
 put('steps',[
 ['Separate budgets for each ad set','ميزانية مستقلة لكل مجموعة إعلانية','I moved from CBO to ABO. Each creative could be judged alone, so the budget went only to the winners.','انتقلت من CBO إلى ABO، فصار الحكم على كل تصميم وحده، وذهبت الميزانية إلى الناجح فقط.'],
 ['WhatsApp confirmation for bulky orders','تأكيد عبر واتساب للطلبات الكبيرة','It replaced the missing stock system and cut incomplete orders by 95%.','عوّض غياب نظام المخزون، وخفض الطلبات غير المكتملة بنسبة 95%.'],
