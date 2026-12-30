@@ -206,7 +206,7 @@ nav{gap:14px}nav a{display:none}
 {
 const $=i=>document.getElementById(i),R=document.documentElement,tx=(e,a,t='span')=>`<${t} class="e">${e}</${t}><${t} class="a">${a}</${t}>`,put=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
 const im=n=>`<img src="img/${n}.jpg" alt="">`;
-$('wall').innerHTML=[['f1','towers*','siren','doctor-q','frio'],['plan','f2','swipe','lift','f3'],['vend','fdubai','flat1','f6','windows'],['gift','f4','till','tower']].map(c=>`<div>${c.map(n=>n.endsWith('*')?`<video id="live" src="video/sixty-towers.mp4" poster="img/towers.jpg" muted loop playsinline preload="none"></video>`:im(n)).join('')}</div>`).join('');
+$('wall').innerHTML=[['f1','towers*','doctor-q','siren','frio'],['plan','f2','swipe','lift','f3'],['vend','fdubai','flat1','f6','windows'],['gift','f4','till','tower']].map(c=>`<div>${c.map(n=>n.endsWith('*')?`<video id="live" src="video/sixty-towers.mp4" poster="img/towers.jpg" muted loop playsinline preload="none"></video>`:im(n)).join('')}</div>`).join('');
 put('steps',[
 ['Separate budgets for each ad set','ميزانية مستقلة لكل مجموعة إعلانية','I moved from CBO to ABO. Each creative could be judged alone, so the budget went only to the winners.','انتقلت من CBO إلى ABO، فصار الحكم على كل تصميم وحده، وذهبت الميزانية إلى الناجح فقط.'],
 ['WhatsApp confirmation for bulky orders','تأكيد عبر واتساب للطلبات الكبيرة','It replaced the missing stock system and cut incomplete orders by 95%.','عوّض غياب نظام المخزون، وخفض الطلبات غير المكتملة بنسبة 95%.'],
