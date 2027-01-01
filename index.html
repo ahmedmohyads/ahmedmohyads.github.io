@@ -63,6 +63,7 @@ main>section:not(.on-y,.souq,.film,.re) .thread .ln{stroke:light-dark(var(--k),v
 .souq,.film,.re{color:var(--c)}.souq{background:#1a2f7a}.re{background:#1b4d95}.film{background:#450b2d}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,7vw,110px)}
 .tall video{display:block;width:min(100%,360px);aspect-ratio:9/16;margin-inline:auto;border-radius:16px;background:#0b1a3f;object-fit:cover}
+.duet{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:22px;align-items:start}.duet figure{margin:0}.duet figcaption{text-align:center}
 .steps{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:20px}.steps p{margin:0}
 .rise{position:relative;min-height:400px;margin-bottom:58px}
 .bar{position:absolute;bottom:0;background:#fff1d624;padding:22px 14px 0;font-size:14.5px;line-height:1.35}
@@ -159,6 +160,14 @@ nav{gap:14px}nav a{display:none}
 <p class="a">أقسّم الجمهور حسب الجنسية والنية: مستثمرو الخليج، والمشترون من الهند وباكستان، والعملاء الناطقون بالروسية، وعائلات المنطقة. ولكل مجموعة عرضها ولغة إعلانها.</p>
 <div class="cols" id="firms"></div></div><div class="g sky" data-s="sky"></div></div></section>
 
+<section class="film" id="satel"><div class="in two"><div class="t">
+<p class="where"><span class="e">Satel, real estate company, Riyadh, January 2027</span><span class="a">ساتل، شركة عقارات، الرياض، يناير 2027</span></p>
+<h2><span class="e">Three ribbons wake up in one building</span><span class="a">ثلاثة شرائط تستيقظ في مبنى واحد</span></h2>
+<p class="e">The company's mark is three ribbons, so the film makes them three residents in one day: the sun that wakes a room, a swimmer who was up first, and neighbours sharing coffee. They meet at the end and become the mark again. 32 seconds, in 3D.</p>
+<p class="a">شعار الشركة ثلاثة شرائط، فجعلها الفيلم ثلاثة سكان في يوم واحد: شمس توقظ الغرفة، وسبّاح سبقها، وجيران يجتمعون على القهوة. وفي النهاية تلتقي وتعود شعارًا. 32 ثانية، بمشاهد ثلاثية الأبعاد.</p>
+<p class="note"><span class="e">A concept film I made on my own initiative; the company did not commission it. The building and rooms are my own visualisation, inspired by published photos of one of its projects, not real footage.</span><span class="a">فيلم مقترح بمبادرة مني، ولم تطلبه الشركة. المبنى والغرف من تصوّري، مستوحاة من صور منشورة لأحد مشاريعها، وليست تصويرًا حقيقيًا.</span></p></div>
+<div class="t tall"><video controls playsinline preload="none" poster="img/satel.jpg" src="video/satel.mp4" aria-label="Satel concept film"></video></div></div></section>
+
 <section class="film" id="wajd"><div class="in two"><div class="t">
 <p class="where"><span class="e">Wajd Al Madinah, real estate company, Madinah, December 2026</span><span class="a">وجد المدينة، شركة عقارات، المدينة المنورة، ديسمبر 2026</span></p>
 <h2><span class="e">A rental ad that opens like a door</span><span class="a">إعلان إيجار يُفتح كالباب</span></h2>
@@ -182,7 +191,8 @@ nav{gap:14px}nav a{display:none}
 <p class="e">I started from a finished clip, not raw footage. I removed the captions burned into the picture, then designed the moving Arabic words and the artery, and added strings and sound effects. Made with Remotion and AI tools.</p>
 <p class="a">بدأت من فيديو جاهز وليس من تصوير خام. أزلت الكلام المطبوع على الصورة، ثم صممت حركة الكلمات العربية والشريان، وأضفت الأوتار والمؤثرات الصوتية. صُنع بأدوات Remotion والذكاء الاصطناعي.</p>
 <p class="note"><span class="e">The medical words are the doctor's own. I cut one question that was asked twice and changed nothing else in the speech.</span><span class="a">الكلام الطبي كلام الدكتور نفسه. حذفت سؤالًا تكرر مرتين، ولم أغيّر شيئًا آخر من الكلام.</span></p></div>
-<div class="t tall"><video controls playsinline preload="none" poster="img/doctor.jpg" src="video/dr-tarief-stent.mp4" aria-label="Dr. Tarief Osama on stents, in Arabic"></video></div></div></section>
+<div class="t tall duet"><figure><video controls playsinline preload="none" poster="img/doctor-ba.jpg" src="video/dr-tarief-before-after.mp4" aria-label="Before and after the edit, in Arabic"></video><figcaption><span class="e">Before and after, 10 seconds</span><span class="a">قبل وبعد، 10 ثوانٍ</span></figcaption></figure>
+<figure><video controls playsinline preload="none" poster="img/doctor.jpg" src="video/dr-tarief-stent.mp4" aria-label="Dr. Tarief Osama on stents, in Arabic"></video><figcaption><span class="e">The full film, 52 seconds</span><span class="a">الفيلم كاملًا، 52 ثانية</span></figcaption></figure></div></div></section>
 
 <section class="early" id="early"><div class="in"><div class="two"><div class="t">
 <p class="where"><span class="e">Warshty, furniture brand, Egypt, 2023</span><span class="a">ورشتي، علامة أثاث، مصر، 2023</span></p>
